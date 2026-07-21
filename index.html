@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dia dos Pais | Presente Perfeito para o Seu Pai</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container" id="app">
+
+<!-- Barra de Oferta -->
+<div class="banner-oferta">
+  OFERTA ESPECIAL DIA DOS PAIS · Frete grátis só hoje
+</div>
+
+<!-- Header Sticky -->
+<header class="header-sticky">
+  <div class="logo">💙 Pai</div>
+  <div class="header-preco" id="headerPreco">R$ <span id="headerPrecoValor">129,90</span></div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <!-- Galeria de Fotos -->
+  <div class="galeria">
+    <div style="position: relative;">
+      <img id="fotoPrincipal" class="foto-principal"
+           src="https://placehold.co/500x500/0F2A43/E8A93C?text=Foto+do+Produto"
+           alt="Produto" onerror="this.src='https://placehold.co/500x500/0F2A43/E8A93C?text=Foto+do+Produto'">
+
+      <div class="foto-badges">
+        <span class="badge badge-dia-pais">🎁 Dia dos Pais</span>
+        <span class="badge badge-desconto" id="badgeDesconto">-35%</span>
+      </div>
+    </div>
+
+    <div class="miniaturas" id="miniaturas"></div>
+  </div>
+
+  <!-- Título e Info -->
+  <h1 class="titulo-produto" id="nomeProduto">Kit Churrasco Personalizado</h1>
+  <p class="subtitulo" id="subtituloProduto">O presente que todo pai churrasqueiro quer</p>
+
+  <!-- Avaliação -->
+  <div class="avaliacao">
+    <span class="estrelas" id="estrelasHeader">★★★★★</span>
+    <div class="avaliacao-info">
+      <span class="nota" id="notaHeader">4.9</span>
+      <span id="totalAvaliacoes">(1.842 avaliações)</span>
+      <span id="vendidosHeader">5.000+ vendidos</span>
+    </div>
+  </div>
+
+  <!-- Preço -->
+  <div class="bloco-preco">
+    <div class="preco-de">De R$ <span id="precoDe">199,90</span></div>
+    <div class="preco-atual">
+      <span class="preco-valor" id="precoAtual">R$ 129,90</span>
+      <span class="desconto-percentual" id="descontoPercentual">-35%</span>
+    </div>
+    <div class="parcelamento" id="parcelamento">12x de R$ 10,82 sem juros</div>
+  </div>
+
+  <!-- Urgência -->
+  <div class="urgencia" id="urgencia">
+    ⏰ Peça até 30/07 para receber antes do Dia dos Pais (09/08)
+  </div>
+
+  <!-- Estoque -->
+  <div class="estoque" id="estoqueContainer">
+    <div style="margin-bottom: 8px;">
+      <strong>Restam apenas <span id="estoqueRestante">14</span> unidades</strong>
+    </div>
+    <div class="estoque-barra">
+      <div class="estoque-preenchido" id="estoqueBarra" style="--estoque-porcentagem: 28%"></div>
+    </div>
+    <div style="margin-top: 8px; font-size: 11px; color: var(--verde);">
+      📈 <span id="vendidosHoje">8</span> vendidos hoje
+    </div>
+  </div>
+
+  <!-- Variante (se aplicável) -->
+  <div class="variante" id="varianteContainer" style="display: none;">
+    <label class="variante-label" id="varianteLabel">Tamanho</label>
+    <div class="variante-opcoes" id="varianteOpcoes"></div>
+  </div>
+
+  <!-- Quantidade -->
+  <div class="quantidade">
+    <button class="qty-btn" id="btnMenos" onclick="window.appInstance.alterarQuantidade(-1)">−</button>
+    <div class="qty-valor" id="quantidadeValor">1</div>
+    <button class="qty-btn" id="btnMais" onclick="window.appInstance.alterarQuantidade(1)">+</button>
+  </div>
+
+  <!-- Botões de Ação -->
+  <div class="acoes">
+    <button class="btn btn-primario" id="btnComprar" onclick="window.appInstance.abrirCheckout()">
+      COMPRAR AGORA
+    </button>
+    <button class="btn btn-secundario" onclick="window.appInstance.adicionarAoCarrinho()">
+      Adicionar ao Carrinho
+    </button>
+  </div>
+
+  <!-- Linha de Confiança -->
+  <div class="confianca">
+    <div class="confianca-item">
+      <div class="confianca-icon">🚚</div>
+      <div class="confianca-texto">Frete Grátis</div>
+    </div>
+    <div class="confianca-item">
+      <div class="confianca-icon">🛡️</div>
+      <div class="confianca-texto">Compra Segura</div>
+    </div>
+    <div class="confianca-item">
+      <div class="confianca-icon">🔄</div>
+      <div class="confianca-texto">Troca 7 dias</div>
+    </div>
+  </div>
+</section>
+
+<!-- Seção Emocional -->
+<section class="emocional">
+  <h2 class="emocional-titulo" id="emocionalTitulo">Um Presente que Diz Mais que Palavras</h2>
+  <p class="emocional-texto" id="emocionalTexto">
+    Dia dos Pais é hora de celebrar quem nos ensinou sobre coragem, dedicação e amor. Cada momento ao lado do pai é especial e merece ser lembrado. Este kit foi feito para criar essas memórias, aqueles churrascos que virão a ser as melhores histórias para contar.
+  </p>
+</section>
+
+<!-- Benefícios -->
+<section class="beneficios">
+  <h2 class="beneficios-titulo">Por Que Você Vai Amar</h2>
+  <div id="beneficiosContainer"></div>
+</section>
+
+<!-- Detalhe do Produto -->
+<section class="detalhe">
+  <h2 class="detalhe-titulo">Conheça Melhor</h2>
+  <p class="detalhe-texto" id="detalheTexto">
+    Um kit completo e personalizado para o churrasqueiro de coração. Incluindo utensílios de qualidade, marinada artesanal e tudo que um pai aprecia em um bom churrasco. Perfeito para criar momentos memoráveis com a família.
+  </p>
+  <img src="https://placehold.co/500x400/0F2A43/E8A93C?text=Produto+em+uso"
+       alt="Produto em uso" class="detalhe-imagem"
+       onerror="this.src='https://placehold.co/500x400/0F2A43/E8A93C?text=Produto+em+uso'">
+</section>
+
+<!-- Avaliações -->
+<section class="avaliacoes">
+  <h2 class="avaliacoes-titulo">Avaliações de Clientes</h2>
+
+  <div class="avaliacoes-resumo">
+    <div class="nota-grande" id="notaGrande">4.9</div>
+    <div class="estrelas-resumo">★★★★★</div>
+    <div style="font-size: 11px; color: var(--cinza); margin-bottom: 12px;">
+      Baseado em <span id="totalAvaliacoes2">1.842</span> avaliações verificadas
+    </div>
+
+    <div class="distribuicao-estrelas" id="distribuicaoEstrelas"></div>
+  </div>
+
+  <div id="comentariosContainer"></div>
+</section>
+
+<!-- Garantia -->
+<section class="garantia">
+  <div class="garantia-titulo">
+    <span class="garantia-icon">✅</span>
+    Garantia de 7 Dias
+  </div>
+  <p class="garantia-texto">
+    Se o produto não chegar perfeito ou você mudar de ideia, devolvemos 100% do seu dinheiro, sem complicação. Sua satisfação é nossa prioridade.
+  </p>
+</section>
+
+<!-- FAQ -->
+<section class="faq">
+  <h2 class="faq-titulo">Perguntas Frequentes</h2>
+  <div id="faqContainer"></div>
+</section>
+
+<!-- CTA Final -->
+<section class="cta-final">
+  <h2 class="cta-final-titulo">Pronto para Surpreender o Seu Pai?</h2>
+  <p class="cta-final-texto">
+    Faça seu pedido agora e receba antes do Dia dos Pais com frete grátis!
+  </p>
+  <button class="btn-cta-final" onclick="window.appInstance.abrirCheckout()">Comprar Agora</button>
+</section>
+
+<!-- Rodapé -->
+<footer class="rodape">
+  <div class="rodape-selos">
+    <div class="selo">
+      <span class="selo-icone">🔒</span>
+      <span class="selo-texto">Compra Segura</span>
+    </div>
+    <div class="selo">
+      <span class="selo-icone">⭐</span>
+      <span class="selo-texto">Avaliado</span>
+    </div>
+    <div class="selo">
+      <span class="selo-icone">📞</span>
+      <span class="selo-texto">Suporte 24h</span>
+    </div>
+  </div>
+
+  <div class="rodape-info">
+    CNPJ: <span id="cnpjRodape">00.000.000/0000-00</span><br>
+    © 2024 <span id="lojaRodape">Loja do Pai</span>. Todos os direitos reservados.
+  </div>
+
+  <div class="rodape-aviso">
+    ⚠️ Esta loja não é afiliada a TikTok, Instagram ou Facebook.<br>
+    Somos um vendedor independente.
+  </div>
+</footer>
+
+</div>
+
+<!-- Barra Fixa Mobile -->
+<div class="barra-fixa-mobile">
+  <div class="barra-fixa-preco">
+    <div class="barra-fixa-preco-rotulo">Por apenas</div>
+    <div class="barra-fixa-preco-valor">R$ <span id="barraFixaPreco">129,90</span></div>
+  </div>
+  <button class="barra-fixa-btn" onclick="window.appInstance.abrirCheckout()">Comprar Agora</button>
+</div>
+
+<!-- Modal de Checkout (do Toutlissie) -->
+<div id="checkout-modal" class="modal-overlay">
+  <!-- Checkout será renderizado aqui pelo app.js -->
+</div>
+
+<!-- Scripts do Toutlissie -->
+<script type="module" src="app.js"></script>
+
+</body>
+</html>
